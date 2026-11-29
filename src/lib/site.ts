@@ -287,6 +287,12 @@ export const packages = [
     highlights: ["Airport pickup", "Sigiriya Rock", "Dambulla"],
   },
   {
+    name: "Ella Hill Country Adventure",
+    img: ella,
+    desc: "Train rides, hikes and misty viewpoints.",
+    highlights: ["Nine Arch Bridge", "Little Adam's Peak", "Scenic train"],
+  },
+  {
     name: "Cultural Triangle Tour",
     img: polonnaruwa,
     desc: "Ancient kingdoms, sacred cities and temples.",

@@ -31,14 +31,14 @@ const nalinPhotos = Object.entries(galleryModules)
 // Complete gallery
 const shots = [
   ...nalinPhotos,
-  { src: images.sigiriya, alt: "Sigiriya at sunrise" },
-  { src: images.beach, alt: "Mirissa beach" },
-  { src: images.safari, alt: "Elephants at Minneriya" },
-  { src: images.ella, alt: "Nine Arch Bridge, Ella" },
-  { src: images.kandy, alt: "Temple of the Tooth, Kandy" },
-  { src: images.whale, alt: "Whale watching, Mirissa" },
-  { src: images.galle, alt: "Galle lighthouse" },
-  { src: images.polonnaruwa, alt: "Gal Vihara, Polonnaruwa" },
+  // { src: images.sigiriya, alt: "Sigiriya at sunrise" },
+  // { src: images.beach, alt: "Mirissa beach" },
+  // { src: images.safari, alt: "Elephants at Minneriya" },
+  // { src: images.ella, alt: "Nine Arch Bridge, Ella" },
+  // { src: images.kandy, alt: "Temple of the Tooth, Kandy" },
+  // { src: images.whale, alt: "Whale watching, Mirissa" },
+  // { src: images.galle, alt: "Galle lighthouse" },
+  // { src: images.polonnaruwa, alt: "Gal Vihara, Polonnaruwa" },
 ];
 
 export default function Gallery() {
